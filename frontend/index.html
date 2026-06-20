@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager Full Stack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <p>Tu gestor de tareas Full Stack</p>
+        </header>
+        <main>
+            <section>
+                <form id="task-form">
+                    <input type="text" id="task-input" placeholder="Escribe una nueva tarea: " required>
+                    <button type="submit">Agregar</button>
+                </form>
+            </section>
+            <section class="task-section">
+                <ul id="task-container"></ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
